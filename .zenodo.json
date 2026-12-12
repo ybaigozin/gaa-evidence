@@ -1,0 +1,26 @@
+{
+  "upload_type": "software",
+  "title": "gaa-evidence: empirical records for the GAA/NSV framework",
+  "creators": [
+    {
+      "name": "Baigozin, Yerbol"
+    }
+  ],
+  "description": "<p>Code, results and verdicts of empirical tests of the General Adaptive Agency (GAA) framework and its Net Strategic Vitality (NSV) accounting, including negative results. This release contains the Kauffman Firm Survey analyses (v1.1, the H-NC aggregation test and the friction trial); all three are negative. The Kauffman Firm Survey data file is not included. Code is MIT-licensed; reports and results files are CC BY 4.0 (see LICENSE-docs.md).</p>",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "General Adaptive Agency",
+    "Net Strategic Vitality",
+    "Kauffman Firm Survey",
+    "negative results",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ybaigozin/GAA",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-workingpaper"
+    }
+  ]
+}

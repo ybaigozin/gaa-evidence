@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+type: software
+title: "gaa-evidence: empirical records for the GAA/NSV framework"
+authors:
+  - family-names: Baigozin
+    given-names: Yerbol
+repository-code: "https://github.com/ybaigozin/gaa-evidence"
+license: MIT
+date-released: 2026-12-12
+keywords:
+  - General Adaptive Agency
+  - Net Strategic Vitality
+  - Kauffman Firm Survey
+  - negative results
