@@ -1,0 +1,14 @@
+# Third-party data is never committed
+*.dta
+*.sav
+*.sas7bdat
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local outputs (published results live under results/)
+out/
+.cache/
